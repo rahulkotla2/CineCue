@@ -1,0 +1,219 @@
+# BookMyShow venue catalog — scrape checklist (Andhra Pradesh & Telangana)
+# Phase 1: sync first with `cinecue catalog sync --phase 1`
+# Status columns are updated in data/catalog_checklist.yaml after each sync run.
+
+version: 1
+
+cities:
+  # --- Phase 1 (initial sync) ---
+  - id: hyderabad
+    name: Hyderabad
+    state: Telangana
+    bms_city_slug: hyderabad
+    region_code_hint: HYD
+    phase: 1
+
+  - id: vijayawada
+    name: Vijayawada
+    state: Andhra Pradesh
+    bms_city_slug: vijayawada
+    region_code_hint: ""
+    phase: 1
+
+  - id: vizag
+    name: Visakhapatnam (Vizag)
+    state: Andhra Pradesh
+    bms_city_slug: vizag-visakhapatnam
+    region_code_hint: ""
+    phase: 1
+
+  - id: vizianagaram
+    name: Vizianagaram
+    state: Andhra Pradesh
+    bms_city_slug: vizianagaram
+    region_code_hint: ""
+    phase: 1
+
+  # --- Phase 2 (Telangana) ---
+  - id: warangal
+    name: Warangal
+    state: Telangana
+    bms_city_slug: warangal
+    region_code_hint: ""
+    phase: 2
+
+  - id: karimnagar
+    name: Karimnagar
+    state: Telangana
+    bms_city_slug: karimnagar
+    region_code_hint: ""
+    phase: 2
+
+  - id: nizamabad
+    name: Nizamabad
+    state: Telangana
+    bms_city_slug: nizamabad
+    region_code_hint: ""
+    phase: 2
+
+  - id: khammam
+    name: Khammam
+    state: Telangana
+    bms_city_slug: khammam
+    region_code_hint: ""
+    phase: 2
+
+  - id: mahbubnagar
+    name: Mahbubnagar
+    state: Telangana
+    bms_city_slug: mahbubnagar
+    region_code_hint: ""
+    phase: 2
+
+  - id: nalgonda
+    name: Nalgonda
+    state: Telangana
+    bms_city_slug: nalgonda
+    region_code_hint: ""
+    phase: 2
+
+  - id: adilabad
+    name: Adilabad
+    state: Telangana
+    bms_city_slug: adilabad
+    region_code_hint: ""
+    phase: 2
+
+  - id: suryapet
+    name: Suryapet
+    state: Telangana
+    bms_city_slug: suryapet
+    region_code_hint: ""
+    phase: 2
+
+  - id: mancherial
+    name: Mancherial
+    state: Telangana
+    bms_city_slug: mancherial
+    region_code_hint: ""
+    phase: 2
+
+  - id: siddipet
+    name: Siddipet
+    state: Telangana
+    bms_city_slug: siddipet
+    region_code_hint: ""
+    phase: 2
+
+  # --- Phase 2 (Andhra Pradesh) ---
+  - id: tirupati
+    name: Tirupati
+    state: Andhra Pradesh
+    bms_city_slug: tirupati
+    region_code_hint: ""
+    phase: 2
+
+  - id: guntur
+    name: Guntur
+    state: Andhra Pradesh
+    bms_city_slug: guntur
+    region_code_hint: ""
+    phase: 2
+
+  - id: nellore
+    name: Nellore
+    state: Andhra Pradesh
+    bms_city_slug: nellore
+    region_code_hint: ""
+    phase: 2
+
+  - id: kakinada
+    name: Kakinada
+    state: Andhra Pradesh
+    bms_city_slug: kakinada
+    region_code_hint: ""
+    phase: 2
+
+  - id: rajahmundry
+    name: Rajahmundry
+    state: Andhra Pradesh
+    bms_city_slug: rajahmundry
+    region_code_hint: ""
+    phase: 2
+
+  - id: kadapa
+    name: Kadapa
+    state: Andhra Pradesh
+    bms_city_slug: kadapa
+    region_code_hint: ""
+    phase: 2
+
+  - id: anantapur
+    name: Anantapur
+    state: Andhra Pradesh
+    bms_city_slug: anantapur
+    region_code_hint: ""
+    phase: 2
+
+  - id: kurnool
+    name: Kurnool
+    state: Andhra Pradesh
+    bms_city_slug: kurnool
+    region_code_hint: ""
+    phase: 2
+
+  - id: ongole
+    name: Ongole
+    state: Andhra Pradesh
+    bms_city_slug: ongole
+    region_code_hint: ""
+    phase: 2
+
+  - id: eluru
+    name: Eluru
+    state: Andhra Pradesh
+    bms_city_slug: eluru
+    region_code_hint: ""
+    phase: 2
+
+  - id: srikakulam
+    name: Srikakulam
+    state: Andhra Pradesh
+    bms_city_slug: srikakulam
+    region_code_hint: ""
+    phase: 2
+
+  - id: chittoor
+    name: Chittoor
+    state: Andhra Pradesh
+    bms_city_slug: chittoor
+    region_code_hint: ""
+    phase: 2
+
+  - id: proddatur
+    name: Proddatur
+    state: Andhra Pradesh
+    bms_city_slug: proddatur
+    region_code_hint: ""
+    phase: 2
+
+  - id: hindupur
+    name: Hindupur
+    state: Andhra Pradesh
+    bms_city_slug: hindupur
+    region_code_hint: ""
+    phase: 2
+
+  - id: tenali
+    name: Tenali
+    state: Andhra Pradesh
+    bms_city_slug: tenali
+    region_code_hint: ""
+    phase: 2
+
+  - id: bhimavaram
+    name: Bhimavaram
+    state: Andhra Pradesh
+    bms_city_slug: bhimavaram
+    region_code_hint: ""
+    phase: 2

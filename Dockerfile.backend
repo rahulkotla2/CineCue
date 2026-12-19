@@ -1,0 +1,24 @@
+# Keep tag in sync with playwright pin in pyproject.toml
+FROM mcr.microsoft.com/playwright/python:v1.64.1-noble
+
+WORKDIR /app
+
+ENV PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PLAYWRIGHT_BROWSERS_PATH=/ms-playwright \
+    MONITOR_DATA_DIR=/app/data \
+    API_HOST=0.0.0.0 \
+    API_PORT=8000
+
+COPY pyproject.toml README.md LICENSE ./
+COPY config/monitor.example.yaml ./config/monitor.example.yaml
+COPY config/catalog ./config/catalog
+COPY cinecue ./cinecue
+
+RUN pip install --index-url https://pypi.org/simple .
+
+RUN mkdir -p /app/data
+
+EXPOSE 8000
+
+CMD ["cinecue", "api", "--host", "0.0.0.0", "--port", "8000"]

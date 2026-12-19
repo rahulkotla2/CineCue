@@ -1,0 +1,37 @@
+# Copy to data/monitor.yaml or pass --config
+# This file is for CLI-only runs (check-once / warmup / run).
+# The web UI stores each tracker in data/jobs.db instead.
+
+name: example-venue
+adapter: bookmyshow_venue
+
+region_code: HYD
+venue_code: ALUC
+venue_slug: allu-cinemas-kokapet
+dates:
+  - "20261106"
+
+# Optional CLI-only filter (web jobs monitor ALL movies on the venue/date unless you set one in the UI):
+# movie_title_contains: Ramayana
+
+# BookMyShow: headed Chrome on Windows is required for a reliable session.
+headless: false
+
+schedule:
+  interval_seconds: 300
+
+# Optional: match by BMS EventGroup (stable across ET codes)
+# event_group: EG00449671
+
+storage_state_path: data/browser_state.json
+browser_profile_path: data/bms_chrome_profile
+database_path: data/monitor.db
+state_path: data/monitor_state.json
+
+venue_label: Example venue
+
+notifications:
+  telegram:
+    enabled: false
+    # Prefer environment variables in .env (do not commit secrets):
+    # TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID

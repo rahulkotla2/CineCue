@@ -1,0 +1,64 @@
+{
+  "ShowDetails": [
+    {
+      "Event": [
+        {
+          "EventTitle": "Moana",
+          "EventCode": "ET00000001",
+          "ChildEvents": [
+            {
+              "EventCode": "ET00000001",
+              "EventGroup": "EG00000001",
+              "EventName": "Moana - English",
+              "EventLanguage": "English",
+              "EventDimension": "2D",
+              "EventUrl": "moana",
+              "ShowTimes": [
+                {
+                  "SessionId": "sess-moana-1",
+                  "ShowTimeCode": "ST001",
+                  "ShowTime": "10:00 AM",
+                  "ShowDateTime": "202611061000",
+                  "AvailStatus": 3,
+                  "ScreenName": "AUDI 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "EventTitle": "Ramayana",
+          "EventCode": "ET00499999",
+          "ChildEvents": [
+            {
+              "EventCode": "ET00499999",
+              "EventGroup": "EG00499999",
+              "EventName": "Ramayana (IMAX 3D) - Telugu",
+              "EventLanguage": "Telugu",
+              "EventDimension": "IMAX 3D",
+              "EventUrl": "ramayana",
+              "ShowTimes": [
+                {
+                  "SessionId": "sess-rama-1",
+                  "ShowTimeCode": "ST101",
+                  "ShowTime": "07:30 PM",
+                  "ShowDateTime": "202611061930",
+                  "AvailStatus": 3,
+                  "ScreenName": "AUDI 1 IMAX"
+                },
+                {
+                  "SessionId": "sess-rama-2",
+                  "ShowTimeCode": "ST102",
+                  "ShowTime": "10:45 PM",
+                  "ShowDateTime": "202611062245",
+                  "AvailStatus": 0,
+                  "ScreenName": "AUDI 1 IMAX"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
